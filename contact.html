@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — [COMPANY NAME]</title>
+  <meta name="description" content="Let’s plan something remarkable. Submit an enquiry." />
+  <meta name="theme-color" content="#07090d" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="nav-wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img src="assets/img/logo.svg" alt="[COMPANY NAME] logo" />
+      </a>
+
+      <button class="menu-btn" data-menu-btn aria-expanded="false" aria-label="Menu">Menu</button>
+
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="events.html">Events</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="events.html">Events</a>
+        <a class="btn btn-primary" href="contact.html">Enquire</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="section">
+    <div class="container">
+      <div class="grid split">
+        <div class="reveal">
+          <div class="kicker">Contact</div>
+          <h1 style="font-size:var(--h2);">Let’s Plan Something Remarkable.</h1>
+          <p class="lead" style="margin-top:12px;">
+            Share a few details and we’ll respond with next steps.
+          </p>
+          <hr class="hr" />
+          <p>
+            Prefer email? <a href="#" style="color: rgba(215,192,138,0.95);">hello@[yourdomain].com</a>
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-inner">
+            <!-- IMPORTANT:
+                 Replace YOUR_FORMSPREE_ID with your Formspree form id, e.g. https://formspree.io/f/abcdwxyz -->
+            <form data-form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="eventType">Event Type</label>
+                  <select id="eventType" name="event_type" required>
+                    <option value="" disabled selected>Select…</option>
+                    <option>Wedding</option>
+                    <option>Corporate Event</option>
+                    <option>Private Dining</option>
+                    <option>Brand / PR Event</option>
+                    <option>Estate Celebration</option>
+                    <option>VIP Hospitality</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="eventDate">Event Date</label>
+                  <input id="eventDate" name="event_date" type="date" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="guestCount">Guest Count</label>
+                  <input id="guestCount" name="guest_count" type="number" min="1" placeholder="e.g. 80" />
+                </div>
+                <div class="field">
+                  <label for="location">Location / Venue</label>
+                  <input id="location" name="location" type="text" placeholder="City or venue name" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required placeholder="Tell us about the occasion, timing, dietary needs, and service style."></textarea>
+              </div>
+
+              <!-- Honeypot (spam trap) -->
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+              <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+              <div class="form-status" data-status></div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta reveal" style="margin-top:28px;">
+        <div class="cta-inner">
+          <div>
+            <div class="kicker">Response</div>
+            <h2>Composed, efficient, and precise.</h2>
+            <p style="margin-top:12px;">We typically reply within 1–2 business days with next steps and availability.</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn btn-ghost" href="services.html">Services</a>
+            <a class="btn btn-ghost" href="events.html">Events</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/img/logo.svg" alt="[COMPANY NAME] logo" style="height:22px; width:auto; opacity:0.95" />
+        <p style="margin-top:12px; max-width: 46ch;">
+          Refined catering and private dining for weddings, corporate occasions, and estate events.
+        </p>
+        <small style="display:block; margin-top:12px;">© <span id="year"></span> [COMPANY NAME]. All rights reserved.</small>
+      </div>
+      <div>
+        <small style="letter-spacing:0.18em; text-transform:uppercase;">Navigation</small>
+        <div style="margin-top:12px; display:grid; gap:10px;">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="events.html">Events</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+      <div>
+        <small style="letter-spacing:0.18em; text-transform:uppercase;">Enquiries</small>
+        <div style="margin-top:12px; display:grid; gap:10px;">
+          <a href="#">hello@[yourdomain].com</a>
+          <a href="#">+44 (0)000 000 000</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Events — [COMPANY NAME]</title>
+  <meta name="description" content="Selected events: the occasion, the menu, the experience." />
+  <meta name="theme-color" content="#07090d" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="nav-wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img src="assets/img/logo.svg" alt="[COMPANY NAME] logo" />
+      </a>
+
+      <button class="menu-btn" data-menu-btn aria-expanded="false" aria-label="Menu">Menu</button>
+
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="events.html">Events</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="services.html">Services</a>
+        <a class="btn btn-primary" href="contact.html">Enquire</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="section">
+    <div class="container">
+      <div class="grid split">
+        <div class="reveal">
+          <div class="kicker">Events / Portfolio</div>
+          <h1 style="font-size:var(--h2);">Minimal. Dark. Refined.</h1>
+        </div>
+        <div class="reveal">
+          <p class="lead">Selected work presented without exaggeration — just objectives, execution, and experience.</p>
+        </div>
+      </div>
+
+      <div class="grid work-grid" style="margin-top:24px;">
+        <div class="work-item reveal" role="group" aria-label="Estate Candlelit Dinner">
+          <img src="assets/img/event-1.jpg" alt="Estate dinner" />
+          <div class="work-overlay">
+            <div class="work-meta">
+              <div>
+                <h3>Estate Candlelit Dinner</h3>
+                <p style="margin-top:6px;">A refined multi-course dining experience.</p>
+              </div>
+              <span>Private Dining</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-item reveal" role="group" aria-label="Modern Wedding Reception">
+          <img src="assets/img/event-2.jpg" alt="Wedding reception" />
+          <div class="work-overlay">
+            <div class="work-meta">
+              <div>
+                <h3>Modern Wedding Reception</h3>
+                <p style="margin-top:6px;">Elegant service flow with editorial presentation.</p>
+              </div>
+              <span>Weddings</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-item reveal" role="group" aria-label="Executive Gala Dining">
+          <img src="assets/img/event-3.jpg" alt="Corporate gala" />
+          <div class="work-overlay">
+            <div class="work-meta">
+              <div>
+                <h3>Executive Gala Dining</h3>
+                <p style="margin-top:6px;">Composed hospitality for formal occasions.</p>
+              </div>
+              <span>Corporate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-item reveal" role="group" aria-label="Brand Launch Hospitality">
+          <img src="assets/img/event-4.jpg" alt="Brand launch" />
+          <div class="work-overlay">
+            <div class="work-meta">
+              <div>
+                <h3>Brand Launch Hospitality</h3>
+                <p style="margin-top:6px;">Menu design aligned to brand aesthetic.</p>
+              </div>
+              <span>Brand Event</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid steps" style="margin-top:28px;">
+        <div class="step reveal">
+          <div class="num">Case Study Structure</div>
+          <h3 style="margin-top:10px;">The Occasion</h3>
+          <p style="margin-top:10px;">Context, venue, guest profile, and service format.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">Case Study Structure</div>
+          <h3 style="margin-top:10px;">The Menu</h3>
+          <p style="margin-top:10px;">Flavour direction, pacing, and dietary considerations.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">Case Study Structure</div>
+          <h3 style="margin-top:10px;">The Experience</h3>
+          <p style="margin-top:10px;">Execution detail, service choreography, and guest flow.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">Case Study Structure</div>
+          <h3 style="margin-top:10px;">Delivery</h3>
+          <p style="margin-top:10px;">On-site coordination, timing discipline, and finish quality.</p>
+        </div>
+      </div>
+
+      <div class="cta reveal" style="margin-top:28px;">
+        <div class="cta-inner">
+          <div>
+            <div class="kicker">Enquiries</div>
+            <h2>Let’s discuss your next occasion.</h2>
+            <p style="margin-top:12px;">Share the date, guest count, and venue — we’ll respond with next steps.</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="contact.html">Submit Enquiry</a>
+            <a class="btn btn-ghost" href="services.html">Services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/img/logo.svg" alt="[COMPANY NAME] logo" style="height:22px; width:auto; opacity:0.95" />
+        <p style="margin-top:12px; max-width: 46ch;">
+          Refined catering and private dining for weddings, corporate occasions, and estate events.
+        </p>
+        <small style="display:block; margin-top:12px;">© <span id="year"></span> [COMPANY NAME]. All rights reserved.</small>
+      </div>
+      <div>
+        <small style="letter-spacing:0.18em; text-transform:uppercase;">Navigation</small>
+        <div style="margin-top:12px; display:grid; gap:10px;">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <small style="letter-spacing:0.18em; text-transform:uppercase;">Enquiries</small>
+        <div style="margin-top:12px; display:grid; gap:10px;">
+          <a href="contact.html">Submit an enquiry</a>
+          <a href="#">hello@[yourdomain].com</a>
+          <a href="#">+44 (0)000 000 000</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
